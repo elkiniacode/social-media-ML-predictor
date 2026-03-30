@@ -1,0 +1,9 @@
+# Environments
+.env
+.env.local
+
+# Node modules (just in case)
+node_modules/
+
+# Mac system files
+.DS_Store
